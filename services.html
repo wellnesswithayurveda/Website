@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Services &amp; Pricing | Wellness with Ayurveda &amp; Yoga</title>
+  <meta name="description" content="View our Ayurveda consultation and Iyengar Yoga session pricing. Online and in-person options available."/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrapper">
+    <a href="index.html" class="site-logo">
+      <span>Wellness with Ayurveda &amp; Yoga</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul style="display:flex;list-style:none;align-items:center;gap:4px">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item">
+          <a class="nav-link has-dropdown" href="#">Consents</a>
+          <ul class="dropdown-menu">
+            <li><a href="ayurveda-consultation.html">Ayurveda Consultation</a></li>
+            <li><a href="yoga-session.html">Yoga Session</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="client-experiences.html">Client Experiences</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" aria-label="Open menu" onclick="openMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay" onclick="closeMobileNav()"></div>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <div class="mobile-nav-close"><button onclick="closeMobileNav()" aria-label="Close menu">✕</button></div>
+  <a href="index.html">Home</a>
+  <a href="about-us.html">About Us</a>
+  <a href="services.html">Services</a>
+  <span style="display:block;padding:14px 0;color:rgba(231,228,217,0.6);font-family:'Source Sans Pro',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,0.08)">Consents</span>
+  <div class="mobile-subnav">
+    <a href="ayurveda-consultation.html">Ayurveda Consultation</a>
+    <a href="yoga-session.html">Yoga Session</a>
+  </div>
+  <a href="contact-us.html">Contact Us</a>
+  <a href="blog.html">Blog</a>
+  <a href="client-experiences.html">Client Experiences</a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Services &amp; Pricing</h1>
+    <p>Personalized wellness programs in Ayurveda and Iyengar Yoga</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-bg-white">
+  <div class="container" style="max-width:720px;text-align:center">
+    <p style="font-size:19px;line-height:1.8;color:#444">To get started, simply reach out to us for a brief introductory call and we'll discuss how we can support your wellness journey. We offer both online and in-person sessions to fit your schedule and location.</p>
+    <div class="mt-8">
+      <a href="contact-us.html" class="btn btn-primary">Schedule Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE LIST -->
+<section class="section-bg-cream">
+  <div class="container">
+    <div class="section-title">
+      <h2>Price List</h2>
+    </div>
+
+    <!-- Yoga Sessions -->
+    <div class="price-category">
+      <h3 class="price-category-title">Yoga Sessions</h3>
+      <div class="price-table">
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">Individual Online</div>
+            <div class="price-desc">One-on-one private Iyengar Yoga session via video call</div>
+          </div>
+          <div class="price-amount">$30 <span class="price-unit">/ 60 min</span></div>
+        </div>
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">Group Online</div>
+            <div class="price-desc">Join a small group Iyengar Yoga class online</div>
+          </div>
+          <div class="price-amount">$15 <span class="price-unit">/ 60 min</span></div>
+        </div>
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">In-Person Individual</div>
+            <div class="price-desc">Private one-on-one Iyengar Yoga session in person</div>
+          </div>
+          <div class="price-amount">$60 <span class="price-unit">/ 60 min</span></div>
+        </div>
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">In-Person Group</div>
+            <div class="price-desc">In-person group Iyengar Yoga class</div>
+          </div>
+          <div class="price-amount price-contact">Contact for pricing</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ayurveda Consultations -->
+    <div class="price-category">
+      <h3 class="price-category-title">Ayurveda Wellness Consultation <span style="font-weight:400;font-size:0.85em">(Online)</span></h3>
+      <div class="price-table">
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">Initial Consultation</div>
+            <div class="price-desc">Comprehensive first consultation — includes Prakriti (constitution) analysis, lifestyle review, and personalized wellness plan</div>
+          </div>
+          <div class="price-amount">$200 <span class="price-unit">/ 90–120 min</span></div>
+        </div>
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">Follow-up Consultation</div>
+            <div class="price-desc">Review progress, adjust recommendations, and address new concerns</div>
+          </div>
+          <div class="price-amount">$75 <span class="price-unit">/ 30–45 min</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Yoga Therapy -->
+    <div class="price-category">
+      <h3 class="price-category-title">Yoga Therapy Session <span style="font-weight:400;font-size:0.85em">(In-Person, 1:1)</span></h3>
+      <div class="price-table">
+        <div class="price-row">
+          <div class="price-row-left">
+            <div class="price-service">One-on-One Yoga Therapy</div>
+            <div class="price-desc">Personalized therapeutic Iyengar Yoga sessions designed to address specific health conditions or concerns</div>
+          </div>
+          <div class="price-amount price-contact">Contact for pricing</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONSENT NOTE -->
+<section class="section-bg-white">
+  <div class="container" style="max-width:760px">
+    <div class="info-box">
+      <h3>Before Your First Appointment</h3>
+      <p>Please complete the appropriate consent form before your first session. This allows us to understand your health background and serve you better.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:20px">
+        <a href="ayurveda-consultation.html" class="btn btn-outline">Ayurveda Consultation Consent</a>
+        <a href="yoga-session.html" class="btn btn-outline">Yoga Session Consent</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <h2>Ready to Begin Your Wellness Journey?</h2>
+  <p>Personalized Ayurveda consultations and Iyengar Yoga sessions from the comfort of your home.</p>
+  <a href="contact-us.html" class="btn btn-secondary">Get in Touch</a>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="site-name">Wellness with Ayurveda &amp; Yoga</div>
+      <p>Dedicated to your holistic wellness through the ancient wisdom of Ayurveda and the precision of Iyengar Yoga.</p>
+      <div class="disclaimer" style="margin-top:20px">
+        <p><strong style="color:rgba(231,228,217,0.75)">Disclaimer:</strong> The information on this site is for educational purposes only and is not intended as medical advice. Always consult your physician before beginning any wellness program.</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact-us.html">Contact Us</a></li>
+        <li><a href="client-experiences.html">Client Experiences</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-contact-item">
+        <span>✉</span>
+        <a href="mailto:drrajeshkanwar@ayurvedascienceoflife.com">drrajeshkanwar@ayurvedascienceoflife.com</a>
+      </div>
+      <div class="footer-contact-item">
+        <span>📞</span>
+        <a href="tel:14806760675">1 (480) 676 0675</a>
+      </div>
+      <div class="footer-contact-item">
+        <span>🕐</span>
+        <span>Available 10AM – 7PM</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Wellness with Ayurveda &amp; Yoga. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+function openMobileNav() {
+  document.getElementById('mobileNav').classList.add('open');
+  document.getElementById('navOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMobileNav() {
+  document.getElementById('mobileNav').classList.remove('open');
+  document.getElementById('navOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+</script>
+</body>
+</html>
